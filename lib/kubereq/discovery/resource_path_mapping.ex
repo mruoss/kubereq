@@ -24,7 +24,7 @@ defmodule Kubereq.Discovery.ResourcePathMapping do
         "apis/apiextensions.k8s.io/v1/customresourcedefinitions/:name",
       "DaemonSet" => "apis/apps/v1/namespaces/:namespace/daemonsets/:name",
       "Deployment" => "apis/apps/v1/namespaces/:namespace/deployments/:name",
-      "DeviceClass" => "apis/resource.k8s.io/v1beta1/deviceclasses/:name",
+      "DeviceClass" => "apis/resource.k8s.io/v1beta2/deviceclasses/:name",
       "DeviceTaintRule" => "apis/resource.k8s.io/v1alpha3/devicetaintrules/:name",
       "EndpointSlice" => "apis/discovery.k8s.io/v1/namespaces/:namespace/endpointslices/:name",
       "Endpoints" => "api/v1/namespaces/:namespace/endpoints/:name",
@@ -68,13 +68,13 @@ defmodule Kubereq.Discovery.ResourcePathMapping do
       "ReplicaSet" => "apis/apps/v1/namespaces/:namespace/replicasets/:name",
       "ReplicationController" => "api/v1/namespaces/:namespace/replicationcontrollers/:name",
       "ResourceClaim" =>
-        "apis/resource.k8s.io/v1beta1/namespaces/:namespace/resourceclaims/:name",
+        "apis/resource.k8s.io/v1beta2/namespaces/:namespace/resourceclaims/:name",
       "ResourceClaimTemplate" =>
-        "apis/resource.k8s.io/v1beta1/namespaces/:namespace/resourceclaimtemplates/:name",
+        "apis/resource.k8s.io/v1beta2/namespaces/:namespace/resourceclaimtemplates/:name",
       "ResourcePoolStatusRequest" =>
         "apis/resource.k8s.io/v1alpha3/resourcepoolstatusrequests/:name",
       "ResourceQuota" => "api/v1/namespaces/:namespace/resourcequotas/:name",
-      "ResourceSlice" => "apis/resource.k8s.io/v1beta1/resourceslices/:name",
+      "ResourceSlice" => "apis/resource.k8s.io/v1beta2/resourceslices/:name",
       "Role" => "apis/rbac.authorization.k8s.io/v1/namespaces/:namespace/roles/:name",
       "RoleBinding" =>
         "apis/rbac.authorization.k8s.io/v1/namespaces/:namespace/rolebindings/:name",
@@ -208,13 +208,6 @@ defmodule Kubereq.Discovery.ResourcePathMapping do
         "apis/resource.k8s.io/v1alpha3/devicetaintrules/:name",
       "resource.k8s.io/v1alpha3/ResourcePoolStatusRequest" =>
         "apis/resource.k8s.io/v1alpha3/resourcepoolstatusrequests/:name",
-      "resource.k8s.io/v1beta1/DeviceClass" => "apis/resource.k8s.io/v1beta1/deviceclasses/:name",
-      "resource.k8s.io/v1beta1/ResourceClaim" =>
-        "apis/resource.k8s.io/v1beta1/namespaces/:namespace/resourceclaims/:name",
-      "resource.k8s.io/v1beta1/ResourceClaimTemplate" =>
-        "apis/resource.k8s.io/v1beta1/namespaces/:namespace/resourceclaimtemplates/:name",
-      "resource.k8s.io/v1beta1/ResourceSlice" =>
-        "apis/resource.k8s.io/v1beta1/resourceslices/:name",
       "resource.k8s.io/v1beta2/DeviceClass" => "apis/resource.k8s.io/v1beta2/deviceclasses/:name",
       "resource.k8s.io/v1beta2/DeviceTaintRule" =>
         "apis/resource.k8s.io/v1beta2/devicetaintrules/:name",
@@ -231,6 +224,8 @@ defmodule Kubereq.Discovery.ResourcePathMapping do
         "apis/scheduling.k8s.io/v1alpha3/namespaces/:namespace/podgroups/:name",
       "scheduling.k8s.io/v1alpha3/Workload" =>
         "apis/scheduling.k8s.io/v1alpha3/namespaces/:namespace/workloads/:name",
+      "scheduling.k8s.io/v1beta1/CompositePodGroup" =>
+        "apis/scheduling.k8s.io/v1beta1/namespaces/:namespace/compositepodgroups/:name",
       "scheduling.k8s.io/v1beta1/PodGroup" =>
         "apis/scheduling.k8s.io/v1beta1/namespaces/:namespace/podgroups/:name",
       "scheduling.k8s.io/v1beta1/Workload" =>
